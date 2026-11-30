@@ -6,8 +6,6 @@
         "result": "100% Completion. 2nd Place.",
         "summary": "Led a team of 5 to 2nd place in the NCRC-U Collegiate Capture the Flag, Operation: Horizon's Edge, solving 100% of the challenges in a 10-hour run. The challenges spanned network reconnaissance, web security, credential attacks, forensics, cryptography, reverse engineering, and Windows/Linux and enterprise identity concepts. I assigned challenges by each member's strengths and handled the credential and network enumeration work myself. Finishing every challenge came down to coordinating five people across categories and keeping the team moving on the next flag whenever someone got stuck.",
         "skills": ["Leadership", "Forensics","Red-team","Linux", "Cybersecurity"],
-        "links": [
-            { "label": "scoreboard", "url": "https://ctf.hackthebox.com/event/3504/scoreboard" }],
         "image":"images/events-images/horizon.png"
         },
       "events-htb_holmes": {
@@ -48,7 +46,7 @@
         "summary": "As EV adoption becomes predominant in the (not so far) future, so does the attack surface. Charging stations are an often-overlooked cybersecurity risk, and with the increasing number of critical vulnerabilities affecting EV charging infrastructure, we wanted to build a solution that puts security first.<br>Here's how it works:<br>  • We start with open-source charging session data stored in Google Cloud Storage, mapped to real charging stations courtesy of the National Laboratory of the Rockies<br>  • That data is analyzed with our Google Gemini  API to detect anomalies and identify known CVEs affecting charging infrastructure.<br>  • The results are standardized into JSON and stored in Google Firestore, where a second Gemini agent generates a user-friendly explanation of each station's security status.<br>  • The information is then displayed on our Firebase web application using the Google Maps Platform, allowing users to quickly find secure charging locations.<br>  • Authentication is handled through Firebase Authentication, with user preferences and favorite charging stations stored our Firestore as well.",
         "skills": ["Cybersecurity", "Detection", "Log Analysis", "Google Cloud", "High-Pressure", "Teamwork", "AI"],
         "links": [
-            { "label": "linkedin post", "url": "https://www.linkedin.com/posts/brenlund_palmettohacks-pcdc-cybersecurityclub-ugcPost-7449934847000801280-0jn0/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF1MokQBoENEZyt5zyDktEC4CIYGvdh1zdM" }],
+            { "label": "linkedin post", "url": "https://www.linkedin.com/posts/brenlund_ev-cves-firestore-ugcPost-7482791039993454593-xSOK/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF1MokQBoENEZyt5zyDktEC4CIYGvdh1zdM" }],
         "image": "images/events-images/bloomhacks.jpeg"
     },
     "events-palmettohacks1": {
