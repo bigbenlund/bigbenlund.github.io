@@ -17,9 +17,8 @@ if (menu) {
 
 // ---------- index.html: typewriter effect on the hero text ----------
 const tagline = document.querySelector("#home-hero p");
-const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-if (tagline && !reduceMotion) {
+if (tagline) {
     const text = tagline.textContent;
     // screen readers get the full text; the typed span is visual only
     tagline.innerHTML = `<span class="visually-hidden">${text}</span><span aria-hidden="true"></span>`;
@@ -157,11 +156,12 @@ function showCard(id) {
             ${side ? `<aside class="card-side">${side}</aside>` : ""}
         </div>
     </div></div>`;
+    
     rx = ry = targetX = targetY = 0;   // start flat, no leftover tilt
     dialog.style.transform = "";
     dialog.showModal();
     cancelAnimationFrame(frame);   // never run two tilt loops at once
-    if (!reduceMotion) tilt();
+    tilt();
     dialog.focus();   // showModal focuses the first link/button, which draws a focus ring; focus the card instead
 }
 
@@ -170,17 +170,19 @@ dialog.addEventListener("click", (e) => {
     if (e.target === dialog || e.target.closest(".card-close")) dialog.close();
 });
 
-// tilt: each frame, ease the card a bit closer to the angle the mouse points at
+// tilt functionality:
 let rx = 0, ry = 0, targetX = 0, targetY = 0, frame;
 
+    //listens for mouse movement
 dialog.addEventListener("mousemove", (e) => {
-    // based on the window, not the card, so the card's own tilt can't feed back into it
+  
     targetY = (e.clientX / window.innerWidth - 0.5) * 8;    // -4 to 4 degrees
     targetX = (e.clientY / window.innerHeight - 0.5) * -8;
 });
 
 dialog.addEventListener("mouseleave", () => (targetX = targetY = 0));
 
+    //gradually tilts on detectedmouse movement
 function tilt() {
     if (!dialog.open) return;
     rx += (targetX - rx) * 0.1;   // move 10% of the remaining distance

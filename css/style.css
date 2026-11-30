@@ -877,12 +877,6 @@ footer p {
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    #detail-card[open] {
-        animation: none;
-    }
-}
-
 /* phone: smaller corners, side column stacks under the main one */
 @media (max-width: 600px) {
     #detail-card {
