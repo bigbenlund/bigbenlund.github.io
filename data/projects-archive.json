@@ -1,0 +1,13 @@
+{
+    "projects-vgarden": {
+        "title": "Vgarden",
+        "role": "Principal Researcher",
+        "summary": "",
+        "details": ["Presented at DistrictCon","Research Paper in Progress","{in progress} Documented Vulnerabilities Disclosed"
+        ],
+        "skills": ["Red-team", "Cybersecurity","Research", "Fuzzing", "Open-Source","Embedded Systems"],
+        "links": [
+            { "label": "github repository (currently private)", "url": "" }
+        ]
+    }
+}

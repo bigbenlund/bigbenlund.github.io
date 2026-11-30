@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="css/style.css">
+        <title>Search</title>
+        <script src="js/main.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <details class="menu">
+                    <summary>☰ Menu</summary>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="current.html">Current</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="events.html">Events/Competitions</a></li>
+                        <li><a href="search.html" aria-current="page">Search</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </details>
+            </nav>
+            <section>
+                <ul>
+                    <li><a href="resume/enlund_resume.pdf" class="btn" target="_blank">Resume</a></li>
+                    <li><a href="https://linkedin.com/in/brenlund" target="_blank">Linkedin</a></li>
+
+                </ul>
+            </section>
+        </header>
+
+        <main>
+            <h1>Search</h1>
+
+            <label for="skill-search">Search by skill</label>
+            <input id="skill-search" list="skill-list" autocomplete="off" placeholder="e.g. Linux">
+            <datalist id="skill-list"></datalist>
+            <p id="search-status" aria-live="polite"></p>
+
+            <ul id="search-results" class="grid"></ul>
+        </main>
+        <footer>
+            <p>&copy; bigbenlund</p>
+        </footer>
+    </body>
+</html>

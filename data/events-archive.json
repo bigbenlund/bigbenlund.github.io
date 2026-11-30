@@ -1,0 +1,97 @@
+{
+      "events-horizons_edge": {
+        "title": "Horizon's Edge CTF",
+        "role":"Team Lead",
+        "date": "2026",
+        "result": "100% Completion. 2nd Place.",
+        "summary": "Led a team of 5 to 2nd place in the NCRC-U Collegiate Capture the Flag, Operation: Horizon's Edge, solving 100% of the challenges in a 10-hour run. The challenges spanned network reconnaissance, web security, credential attacks, forensics, cryptography, reverse engineering, and Windows/Linux and enterprise identity concepts. I assigned challenges by each member's strengths and handled the credential and network enumeration work myself. Finishing every challenge came down to coordinating five people across categories and keeping the team moving on the next flag whenever someone got stuck.",
+        "skills": ["Leadership", "Forensics","Red-team","Linux", "Cybersecurity"],
+        "links": [
+            { "label": "scoreboard", "url": "https://ctf.hackthebox.com/event/3504/scoreboard" }],
+        "image":"images/events-images/horizon.png"
+        },
+      "events-htb_holmes": {
+        "title": "HackTheBox Holmes CTF",
+        "role":"Vice-President",
+        "date": "2026",
+        "result": "111/111 Flags Found. Top 2% Placement.",
+        "summary": "Completed all 111 of 111 flags with my team in Hack The Box's Holmes CTF 2026, a five-day defensive CTF built around a single incident investigation. Solving it took SOC and DFIR work: triaging logs and alerts, reconstructing attacker timelines from endpoint and network evidence, and analyzing malware to extract indicators of compromise. Flags also required mapping activity to MITRE ATT&CK and tying findings back to threat intelligence. Full completion meant splitting challenges across the team and cross-checking each other's findings, since the evidence chain carried from one flag to the next.",
+        "skills": ["Leadership", "Forensics","Blue-team","Linux", "Amazon Web Services (AWS)", "CLI", "Cybersecurity"],
+        "links": [
+            { "label": "scoreboard", "url": "https://ctf.hackthebox.com/event/3504/scoreboard" }],
+        "image":"images/events-images/holmes.png"
+        },
+      "events-palmettohacks2026": {
+        "title": "PalmettoHacks",
+        "role":"Organizer",
+        "date": "2026",
+        "result": "~100 Attendees, 5-figure funding",
+        "summary": "Led the entire pre-event phase of PalmettoHacks, the University of South Carolina's first official Major League Hacking event (24 hours). Secured $10,000 in funding from 8 corporate sponsors, including CVS Healthy and Capgemini, by pitching tiered sponsorship packages. Owned the budget, coordination, logistics, and online presence of the event.",
+        "skills": ["Leadership", "Organizing", "Managing", "Negotiating"],
+        "links": [
+            { "label": "palmettohacks.com", "url": "https://www.palmettohacks.com" }]
+        },
+      "events-bandit_otw": {
+        "title": "Bandit OverTheWire",
+        "date": "2026",
+        "result": "100% Completion",
+        "summary": "OverTheWire is a multi-stage Linux wargame containing 31 progressive command-line challenges focused on system inspection, access control, and flag extraction. Each level requires a different skill, including: chaining shell utilities, auditing file permissions and SUID binaries, and analyzing hidden artifacts under constrained conditions. Completing the wargame <strong>demonstrates command line fluency</strong>, enumeration, and methodical problem-solving in Unix environments.",
+        "skills": ["Cybersecurity", "Linux", "Red-team", "Forensics", "Shell", "Cybersecurity"],
+        "links": [
+            { "label": "wargame link", "url": "https://overthewire.org/wargames/bandit/" }]
+        },
+    "events-bloomhacks": {
+        "title": "BloomHacks",
+        "role": "Team Lead",
+        "date": "2026",
+        "result": "The friends we made along the way",
+        "summary": "As EV adoption becomes predominant in the (not so far) future, so does the attack surface. Charging stations are an often-overlooked cybersecurity risk, and with the increasing number of critical vulnerabilities affecting EV charging infrastructure, we wanted to build a solution that puts security first.<br>Here's how it works:<br>  • We start with open-source charging session data stored in Google Cloud Storage, mapped to real charging stations courtesy of the National Laboratory of the Rockies<br>  • That data is analyzed with our Google Gemini  API to detect anomalies and identify known CVEs affecting charging infrastructure.<br>  • The results are standardized into JSON and stored in Google Firestore, where a second Gemini agent generates a user-friendly explanation of each station's security status.<br>  • The information is then displayed on our Firebase web application using the Google Maps Platform, allowing users to quickly find secure charging locations.<br>  • Authentication is handled through Firebase Authentication, with user preferences and favorite charging stations stored our Firestore as well.",
+        "skills": ["Cybersecurity", "Detection", "Log Analysis", "Google Cloud", "High-Pressure", "Teamwork", "AI"],
+        "links": [
+            { "label": "linkedin post", "url": "https://www.linkedin.com/posts/brenlund_palmettohacks-pcdc-cybersecurityclub-ugcPost-7449934847000801280-0jn0/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF1MokQBoENEZyt5zyDktEC4CIYGvdh1zdM" }],
+        "image": "images/events-images/bloomhacks.jpeg"
+    },
+    "events-palmettohacks1": {
+        "title": "PalmettoHacks",
+        "role": "Backend (Azure) Security Architect",
+        "date": "2026",
+        "result": "1st place",
+        "summary": "InsureFlow AI is an insurance operations platform that streamlines the full policy lifecycle (underwriting, claims triage, catastrophe response, renewals, and audit logging) through secure, human-in-the-loop decision support, surfacing Azure OpenAI–generated recommendations that adjusters and underwriters review and act on rather than automating people out of the loop.<br><br>I focused on the  Azure security architecture end-to-end: Key Vault for secrets management, Managed Identity for credential-free service authentication, and Entra ID RBAC for role-scoped access across the platform, backed by comprehensive audit logging that captures every automated recommendation and human decision for a traceable, compliance-ready record. Paired with Cosmos DB for low-latency, globally distributed policy and claims data, the result is a single operational backbone that accelerates the most time-sensitive insurance workflows while meeting the security, access-control, and auditability standards the industry demands.",
+        "skills": ["Azure", "Cloud", "IAM", "Secure Coding", "AI", "Backend Security"],
+        "links": [
+            { "label": "linkedin post", "url": "https://www.linkedin.com/posts/brenlund_palmettohacks-pcdc-cybersecurityclub-ugcPost-7449934847000801280-0jn0/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF1MokQBoENEZyt5zyDktEC4CIYGvdh1zdM" }],
+        "image": "images/events-images/palmettohacks1.jpeg"
+    },
+    "events-pcdc2026": {
+        "title": "Palmetto Cyber Defense Competition",
+        "role": "Vice-President",
+        "date": "2026",
+        "result": "2nd place",
+        "summary": "At PCDC, teams from colleges across the Southeast defend enterprise-style networks and simulated physical infrastructure under real-time attack by professional penetration testers for nearly eight hours. Competing with the CybersecurityClub at USC, we scored the highest overall in keeping essential business services running; one of the most demanding and operationally important parts of the competition.",
+        "skills": ["Linux", "SCADA", "Incident response", "Blue-team", "Cybersecurity", "High-Pressure", "Teamwork"],
+        "image": "images/events-images/pcdc2026.jpeg"
+    },
+    "events-startup_sprint": {
+    "title": "Startup Sprint",
+    "date": "2025",
+    "role": "Co-Captain",
+    "result": "Most Investible Award",
+    "summary": "Experienced Developers, Analysts and Innovators competed across a grueling 24-hour sprint, going through ideation, validation, customer discovery, and live pitching, all under the pressure of the clock and the scrutiny of a panel of real investors and operators who pulled no punches. They dug into revenue models, customer acquisition, and execution ability.",
+    "details": ["Turned a non-technical idea into a most viable product", "Presented the product to non-technical expeirenced entrepreneurs"],
+    "skills": ["Public Speaking", "High-Pressure", "Teamwork"],
+    "links": [{ "label": "linkedin post", "url": "https://www.linkedin.com/posts/brenlund_startupsprint-mostinvestable-student-ugcPost-7444565594852675584-HL47/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF1MokQBoENEZyt5zyDktEC4CIYGvdh1zdM" }],
+    "image": "images/events-images/startup-sprint.jpeg"
+    },
+    "events-gridstormhacks": {
+    "title": "Gridstorm Hacks",
+    "date": "2025",
+    "role": "Backend (AWS) Architect",
+    "result": "Successful Defense to CTO & Internship Offer",
+    "summary": "Created PolePadAI in 24 hours for Dominion Energy, an AI-powered utility inspection platform that eliminates manual workflows for field inspectors:<br>1. Vision-AI automatically parses asset tags on utility poles: weathered, faded, embossed.<br>2. Automated Inspection data is normalised and sent to our backend.<br>3. Inspectors, through a secure front-end social platform, can edit and review recent inspections. They can also see long-term inspection trails and sort through poles by attribute.",
+    "details": ["Automated S3 image uploads triggered on inspector capture", "Presigned URLs keeping all photo access private and time-limited", "Lambda functions orchestrating the entire AI pipeline", "DynamoDB tables for users, submissions, and inspector flags with a GSI for flexible querying", "Least-privilege IAM policies across every service"],
+    "skills": ["Cloud","Public Speaking", "High-Pressure", "Teamwork", "Amazon Web Services (AWS)", "Secure Coding", "IAM", "AI"],
+    "links": [{ "label": "linkedin post", "url": "https://www.linkedin.com/posts/brenlund_hackathon-aws-lambda-ugcPost-7447342287027597312-8ELt/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF1MokQBoENEZyt5zyDktEC4CIYGvdh1zdM" }],
+    "image": "images/events-images/gridstorm.jpeg"
+}
+
+}

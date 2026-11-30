@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="css/style.css">
+        <title>Contact Me</title>
+        <script src="js/main.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <details class="menu">
+                    <summary>☰ Menu</summary>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="current.html">Current</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="events.html">Events/Competitions</a></li>
+                        <li><a href="search.html">Search</a></li>
+                        <li><a href="contact.html" aria-current="page">Contact</a></li>
+                    </ul>
+                </details>
+            </nav>
+            <section>
+                <ul>
+                    <li><a href="resume/enlund_resume.pdf" class="btn" target="_blank">Resume</a></li>
+                    <li><a href="https://linkedin.com/in/brenlund" target="_blank">Linkedin</a></li>
+                </ul>
+            </section>
+        </header>
+        <main>
+            <h1>Contact Me</h1>
+            <p>Located in Columbia, SC</p>
+
+            <form id="contact-form" action="https://formspree.io/f/xeagnllr" method="POST">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" aria-describedby="name-error" required>
+                <p class="error" id="name-error"></p>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" aria-describedby="email-error" required>
+                <p class="error" id="email-error"></p>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" aria-describedby="message-error" required></textarea>
+                <p class="error" id="message-error"></p>
+
+                <!-- spam trap: hidden from people, bots fill it in -->
+                <input type="text" name="_gotcha" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                <button type="submit" class="btn">Send</button>
+                <p id="form-status" role="status"></p>
+            </form>
+        </main>
+        <footer>
+            <p>&copy; bigbenlund</p>
+        </footer>
+    </body>
+</html>

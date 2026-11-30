@@ -1,0 +1,9 @@
+{
+    "extended-classes": {
+        "title": "Past (relevant) classes",
+        "details": ["Cybersecurity Operations - A", "Computer Applications in Business - A", "Intro to Networking - A", "Advanced Programming (C++) - A", "Intro to Databases - A", "Intro to Hardware & Software","Unix/Linux Fundamentals - A",
+        "Intro to Algebraic Structures - A", "Linear Algebra for Comp Sci - A", "Computer Networking (Graduate-level) - A","Software Engineering (Java) - A","Data Structures & Algorithims - A","Discrete Math for Comp Sci - A", "Intro to Algorithmic Design II - A", "Intro to Computer Organization - B+","Public Speaking - A","Intro to Algorithmic Design 1 - A"
+        ],
+        "skills":["C++","Java","Python","Algorithims","Backend","Data Structures","Cybersecurity","Networking"]
+    }
+}
